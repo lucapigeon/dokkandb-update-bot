@@ -2,6 +2,7 @@
   "telegram_chat_ids_enc": "gAAAAABq5iz0iEzw4-vHnRMpw36nn2aMP_WImumgBKxCHqREBM85joarJaq8h0bZ2SCCA7zjwXIhhZhEXnYTP_k7RIezLGvO4fUBMsGR7epB0HFKAEfYzTukr_14jmmMQO6ew15eTeKE",
   "telegram_update_offset": 896954179,
   "GLB|cards": [
+    "1021971",
     "1034821",
     "1027821",
     "1033731",
@@ -14,8 +15,7 @@
     "1034731",
     "1013391",
     "1027581",
-    "1034681",
-    "1032241"
+    "1034681"
   ],
   "GLB|news": [
     "107535",
@@ -370,13 +370,14 @@
     "/events/limited/805"
   ],
   "GLB|events|challenge": [
+    "/events/challenge/1732",
+    "/events/challenge/767",
     "/events/challenge/1786",
     "/events/challenge/1751",
     "/events/challenge/1783",
     "/events/challenge/1784",
     "/events/challenge/1781",
     "/events/challenge/1723",
-    "/events/challenge/767",
     "/events/challenge/1737",
     "/events/challenge/1728",
     "/events/challenge/1778",
@@ -400,7 +401,6 @@
     "/events/challenge/1748",
     "/events/challenge/1742",
     "/events/challenge/1738",
-    "/events/challenge/1732",
     "/events/challenge/1716",
     "/events/challenge/720",
     "/events/challenge/1727",
