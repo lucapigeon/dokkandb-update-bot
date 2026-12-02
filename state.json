@@ -1042,13 +1042,14 @@
     "/events/limited/805"
   ],
   "JP|events|challenge": [
+    "/events/challenge/1732",
+    "/events/challenge/767",
     "/events/challenge/1786",
     "/events/challenge/1751",
     "/events/challenge/1783",
     "/events/challenge/1781",
     "/events/challenge/1784",
     "/events/challenge/1723",
-    "/events/challenge/767",
     "/events/challenge/1737",
     "/events/challenge/1728",
     "/events/challenge/1778",
@@ -1072,7 +1073,6 @@
     "/events/challenge/1748",
     "/events/challenge/1742",
     "/events/challenge/1738",
-    "/events/challenge/1732",
     "/events/challenge/1716",
     "/events/challenge/1727",
     "/events/challenge/765",
