@@ -18,15 +18,15 @@
     "1034681"
   ],
   "GLB|news": [
+    "107612",
+    "107573",
+    "107558",
     "107547",
     "107239",
     "107542",
     "107541",
     "106928",
-    "105798",
-    "101488",
-    "105875",
-    "107540"
+    "105798"
   ],
   "GLB|summons|1": [
     "12630"
@@ -831,7 +831,7 @@
     "/events/bonus/267",
     "/events/bonus/293",
     "/events/bonus/253",
-    "/events/bonus/245",
+    "/events/bonus/116",
     "/events/bonus/120",
     "/events/bonus/111",
     "/events/bonus/1222"
@@ -849,6 +849,7 @@
     "/events/growth/588",
     "/events/growth/1511",
     "/events/growth/782",
+    "/events/growth/610",
     "/events/growth/792",
     "/events/growth/789",
     "/events/growth/716",
