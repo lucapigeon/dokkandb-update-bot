@@ -29,9 +29,11 @@
     "107529"
   ],
   "GLB|summons|1": [
+    "12650",
     "12630"
   ],
   "GLB|summons|3": [
+    "12662",
     "12644",
     "12640",
     "12646",
@@ -365,8 +367,8 @@
     "/events/limited/805"
   ],
   "GLB|events|challenge": [
-    "/events/challenge/1751",
     "/events/challenge/1785",
+    "/events/challenge/1751",
     "/events/challenge/713",
     "/events/challenge/1732",
     "/events/challenge/767",
@@ -693,6 +695,7 @@
     "301825"
   ],
   "JP|summons|1": [
+    "2276",
     "2267"
   ],
   "JP|summons|3": [
