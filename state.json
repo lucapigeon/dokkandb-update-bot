@@ -827,6 +827,7 @@
     "/events/story/352"
   ],
   "JP|events|bonus": [
+    "/events/bonus/298",
     "/events/bonus/1235",
     "/events/bonus/1231",
     "/events/bonus/223",
@@ -849,9 +850,11 @@
     "/events/growth/503",
     "/events/growth/576",
     "/events/growth/507",
+    "/events/growth/616",
     "/events/growth/588",
     "/events/growth/1511",
     "/events/growth/782",
+    "/events/growth/612",
     "/events/growth/792",
     "/events/growth/789",
     "/events/growth/716",
