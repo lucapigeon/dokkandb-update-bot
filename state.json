@@ -167,6 +167,7 @@
     "/events/story/175"
   ],
   "GLB|events|bonus": [
+    "/events/bonus/1236",
     "/events/bonus/1233",
     "/events/bonus/1235",
     "/events/bonus/223",
@@ -176,12 +177,13 @@
     "/events/bonus/293",
     "/events/bonus/253",
     "/events/bonus/116",
-    "/events/bonus/245",
     "/events/bonus/120",
     "/events/bonus/111",
     "/events/bonus/1222"
   ],
   "GLB|events|growth": [
+    "/events/growth/562",
+    "/events/growth/555",
     "/events/growth/1525",
     "/events/growth/737",
     "/events/growth/1524",
@@ -676,6 +678,7 @@
     "/events/dbstory/903"
   ],
   "GLB|events|battlefield": [
+    "/events/battlefield/115",
     "/events/battlefield/106"
   ],
   "JP|cards": [
