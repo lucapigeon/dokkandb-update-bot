@@ -29,9 +29,13 @@
     "107578"
   ],
   "GLB|summons|1": [
+    "12682",
+    "12668",
     "12658"
   ],
   "GLB|summons|3": [
+    "12694",
+    "12680",
     "12662",
     "12644",
     "12640",
@@ -702,6 +706,8 @@
     "301620"
   ],
   "JP|summons|1": [
+    "2290",
+    "2284",
     "2280"
   ],
   "JP|summons|3": [
@@ -1034,9 +1040,9 @@
     "/events/limited/805"
   ],
   "JP|events|challenge": [
-    "/events/challenge/1751",
-    "/events/challenge/1784",
     "/events/challenge/1794",
+    "/events/challenge/1784",
+    "/events/challenge/1751",
     "/events/challenge/1787",
     "/events/challenge/1728",
     "/events/challenge/1785",
