@@ -842,6 +842,7 @@
     "/events/story/352"
   ],
   "JP|events|bonus": [
+    "/events/bonus/1236",
     "/events/bonus/1233",
     "/events/bonus/1235",
     "/events/bonus/223",
@@ -856,6 +857,8 @@
     "/events/bonus/1222"
   ],
   "JP|events|growth": [
+    "/events/growth/555",
+    "/events/growth/562",
     "/events/growth/1525",
     "/events/growth/1524",
     "/events/growth/737",
@@ -1351,6 +1354,7 @@
     "/events/dbstory/903"
   ],
   "JP|events|battlefield": [
+    "/events/battlefield/115",
     "/events/battlefield/106"
   ],
   "telegram_preferences_migrated": true
